@@ -13,7 +13,12 @@ And lots of information from my orientdb+docker explorations. Read on!
 Building the image on your own
 ------------------------------
 
+
 1. Checkout this project to a local folder cding to it
+  ```bash
+git clone https://github.com/orientechnologies/orientdb-docker
+cd orientdb-docker
+  ```
 
 2. Build the image:
   ```bash
